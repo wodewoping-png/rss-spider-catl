@@ -1,0 +1,432 @@
+﻿title,link,source,published_str,pub_date,doi,last_author,abstract,abstract_source,must_have_abstract
+Correction to: Lifespan development of EEG alpha and aperiodic component sources is shaped by the connectome and axonal delays,https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag719/9286225?rss=1,National Science Review Advance Access,2026-12-26 00:00:00 UTC,2026-12-26 00:00:00+00:00,10.1093/nsr/nwag719,Pedro A Valdes-Sosa,"In the article ‘Lifespan development of EEG alpha and aperiodic component sources is shaped by the connectome and axonal delays’ (National Science Review, Volume 13, Issue 7, https://doi.org/10.1093/nsr/nwag076), the acknowledgement of support from the Sichuan Provincial Science and Technology Project (2024JDHJ0064) was inadvertently omitted by the authors from the published Funding section. The corrected Funding section is given below. No other part of the article is changed. This work was supported by the National Key R&D Program of China (2024YFE0215100), the Brain Science and Brain-Inspired Intelligence Technology National Science and Technology Major Project (2022ZD0208500) and the National Natural Science Foundation of China (W2411084). This work was also supported in part by the Sichuan Provincial Science and Technology Project (2024JDHJ0064). Additional funding was provided by the Key Research and Development Projects of the Science and Technology Department of Chengdu (2024-YF08-00072-GX) and the Chengdu Science and Technology Bureau Program (2022-GH02-00042-HZ). Institutional support was received from the University of Electronic Science and Technology of China (UESTC) through the CNS Program (Y0301902610100201). This research was further supported by the European Union’s Horizon Europe Programme under Specific Grant Agreements No. 101147319 (EBRAINS 2.0 Project) and No. 101137289 (Virtual Brain Twin Project), as well as by a government grant administered by the Agence Nationale de la Recherche (ANR) within the France 2030 framework (ANR-22-PESN-0012). L.M. acknowledges personal support from the Hundred Talents Program of UESTC, the Outstanding Young Talents (Overseas) Program of the National Natural Science Foundation of China and talent initiatives of Sichuan Province and Chengdu Municipality.",openalex,0
+"Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities",https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202508165?af=R,Wiley: Advanced Materials: Table of Contents,2026-12-26 03:36:33 UTC,2026-12-26 03:36:33+00:00,10.1002/adma.202508165,Yun Song,"ABSTRACT
+                  
+                    The hydrogen element is ubiquitous in lithium batteries, most commonly appearing as a proton or as hydrogen gas, a harmful by‐product generated during charge‐discharge cycles. Another form of hydrogen, H
+                    −
+                    , typically exists in metal hydrides. The potential applications of metal hydrides in lithium batteries are far greater than could have been previously envisaged, yet this fact has been overlooked for a long time. More recently, an all‐solid‐state battery system provides a renaissance to hydrides for the simple process and excellent compatibility between hydride electrolyte and Li metal. Meanwhile, the potential of hydrides in prelithiation and solid electrolyte interphases (SEI) has been continuously revealed, showing the versatility of hydrides in battery chemistry. Herein, we provide a systematic overview of hydrides in electrolyte, SEI, prelithiation, and anode, with a special focus on what researchers have done, are doing, and could do to ensure the bright future of hydride‐based batteries.",crossref,0
+Selective Surface Passivation Enables Stable Yet Adaptive Covalent Network Polymers,https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76185?af=R,Wiley: Advanced Materials: Table of Contents,2026-12-26 03:38:14 UTC,2026-12-26 03:38:14+00:00,10.1002/adma.76185,Wei Zhang,"ABSTRACT
+                  Covalent adaptable networks (CANs), enabled by dynamic covalent chemistry (DCvC), have shown great promise in bridging the gap between the mechanical robustness of thermosets and the facile recyclability of thermoplastics. While polyimine CANs are distinguished by their ready accessibility, rapid bond exchange and excellent processability, their broader application is limited by the inherent hydrolytic vulnerability of imine bonds, which makes them lack high resistance to moisture and acid. Here, we demonstrate an efficient room‑temperature surface passivation method that overcomes this dilemma. By exposing the polymer to a solution of sodium chlorite‐based oxidant for as little as five minutes at room temperature, we selectively convert surface imines into stable amide linkages, creating a protective layer at the nano to micro scale. This thin barrier renders the bulk material resistant to 2 N HCl while preserving its structural integrity, mechanical performance and recyclability. By spatially decoupling surface stability from bulk adaptability, this approach addresses the durability–adaptability trade‐off in polyimines and suggests a design principle for other CANs, provided that suitable surface stabilization reactions can be implemented while preserving network connectivity and bulk dynamic functionality.",crossref,0
+Entropy‐Driven Coordination–Structure Coupling in High‐Entropy Prussian Blue Analogue Cathodes for Ultralong‐Lived Aqueous Sodium‐Ion Hybrid Capacitors,https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76254?af=R,Wiley: Advanced Materials: Table of Contents,2026-12-26 03:39:46 UTC,2026-12-26 03:39:46+00:00,10.1002/adma.76254,Zhenhai Wen,"ABSTRACT
+                  
+                    Aqueous sodium‐ion hybrid capacitors (SIHCs) offer a promising route toward safe, sustainable, and resource‐abundant energy storage beyond lithium‐ion batteries, yet their development is constrained by the difficulty of reconciling cathode redox activity, ion‐transport kinetics, and structural stability. Here, we introduce configurational entropy as a design parameter to regulate local coordination chemistry in high‐entropy Prussian blue analogues (HE‐PBAs), enabling simultaneous framework stabilization and redox activation.
+                    Operando
+                    spectroscopy and machine‐learning‐assisted atomistic simulations reveal chemically differentiated metal coordination environments that couple multi‐metal redox processes with lattice‐strain regulation. The redox‐active Mn, Fe, Co, and Cu centers provide complementary charge‐compensation pathways, while Ni‐containing coordination environments contribute to accommodating local distortions. The coordination and electronic interactions facilitate Na
+                    +
+                    transport kinetics while suppressing structural deformation, yielding a quasi‐zero‐strain reaction with only 1.71% unit‐cell volume variation during cycling. Leveraging entropy‐regulated coordination–structure coupling, the resulting aqueous SIHCs achieves high‐energy/power density of 113.2 Wh kg
+                    −1
+                    /20640 W kg
+                    −1
+                    and ultralong cycling life over 30 000 cycles. A quasi‐solid‐state flexible pouch cell further retains 92.2% of its initial energy density under bending, demonstrating mechanical resilience. This work uncovers configurational entropy as a chemical variable for programming coordination chemistry and structure–reactivity coupling in multicomponent open‐framework electrodes for next‐generation sodium‐based energy storage.",crossref,0
+Rational Design of Self‐Supported Catalytic Electrodes for Alkaline Water Electrolysis Towards Industrial Applications: A Multiscale Framework from Active‐Site Regulation to Scalable Manufacturing,https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75932?af=R,Wiley: Advanced Materials: Table of Contents,2026-12-26 03:41:43 UTC,2026-12-26 03:41:43+00:00,10.1002/adma.75932,Jianbo Wu,"ABSTRACT
+                  Alkaline water electrolysis enables green hydrogen production using earth‐abundant catalysts. Self‐supported catalytic electrodes (SSCEs), which integrate active species with conductive porous scaffolds, provide a platform for coordinating catalyst chemistry, electrode transport, and mechanical integrity. However, the development of SSCEs remains limited by a persistent mismatch between laboratory performance and industrial requirements. This review presents a multiscale framework for the rational design of SSCEs. We first summarize alkaline hydrogen evolution reaction (HER) and oxygen evolution reaction (OER) mechanisms, and examine the origins of the lab‐to‐industry gap. Cross‐scale metrics and descriptors related to activity, stability, transport, and scalability are then discussed to reinterpret electrocatalyst evaluation for integrated electrode systems. On this basis, recent advances are subsequently organized across nanoscale regulation of active sites, microscale engineering of electrode structures, and macroscale development of manufacturable fabrication routes. Finally, this review identifies the methodological and technological advances needed to move SSCE research from isolated performance optimization toward integrated, large‐area electrode platforms for industrial alkaline water electrolysis.",crossref,0
+"Thermally Programmed Nanoscale Hetero‐Assembly Enables Ultralow‐Friction, Wear‐Resistant Nanocomposite Coatings",https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76276?af=R,Wiley: Advanced Materials: Table of Contents,2026-12-26 03:42:48 UTC,2026-12-26 03:42:48+00:00,10.1002/adma.76276,Yandong Jia,"ABSTRACT
+                  
+                    Scalable fabrication of nanostructured wear‐resistant coatings is hindered by the trade‐off between high‐throughput deposition and precise nanoscale control. In this study, atmospheric plasma spraying (APS) combined with isothermal treatment at 620°C converts a chemically heterogeneous, nonequilibrium high‐entropy alloy coating into a hierarchically ordered nanocomposite. Thermal treatment promotes phase separation, chemical partitioning, ordering, and partial oxide crystallization while preserving heterogeneous structural features inherited from rapid solidification. The resulting architecture consists of an interpenetrating B2/L1
+                    2
+                    nano‐eutectoid network and an amorphous‐crystalline multicomponent oxide skeleton. Micropillars from the nano‐eutectoid region exhibit ∼3 GPa yield strength, &gt;5.4 GPa peak compressive stress and &gt;30% uniform strain, with the peak stress ∼17 times that of the as‐sprayed coating. At the coating scale, hardness increases to ∼600 HV
+                    0.5
+                    , the steady friction coefficient decreases to ∼0.24, and the wear rate drops from 8.80 × 10
+                    −4
+                    to 5.61 × 10
+                    −5
+                    mm
+                    3
+                    N
+                    −1
+                    m
+                    −1
+                    . Strengthening arises from dislocations in B2, stacking faults, twinning and transformation‐assisted deformation in L1
+                    2
+                    , together with a ∼40 nm amorphous oxide‐rich tribolayer. These complementary mechanisms provide load bearing, distributed plasticity and interfacial protection. This work establishes a thermally programmable manufacturing strategy that converts deposition‐encoded heterogeneity into strong, damage‐tolerant and wear‐resistant nanoscale architectures.",crossref,0
+Template‐Defined Aβ42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors,https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76243?af=R,Wiley: Advanced Materials: Table of Contents,2026-12-26 03:43:46 UTC,2026-12-26 03:43:46+00:00,10.1002/adma.76243,Yongjun Zhang,"ABSTRACT
+                  
+                    Selective recognition of amyloid‐β (Aβ) in protein‐rich biological environments remains a major challenge for nanotherapeutic intervention against Alzheimer's disease (AD). Although numerous Aβ‐targeting nanomaterials have been developed to increase binding affinity, their ability to recognize Aβ selectively under protein‐competitive conditions has received considerably less attention. Here, we report dopamine‐derived molecularly imprinted polymer (MIP) nanoparticles that encode shape‐ and site‐complementary binding cavities for Aβ
+                    42
+                    , enabling highly selective, high‐capacity recognition under protein‐competitive conditions. The MIPs preferentially sequester soluble Aβ
+                    42
+                    monomers, thereby suppressing pathological aggregation and promoting the gradual remodeling of preexisting fibrils. Leveraging the intrinsic antioxidant activity of the polydopamine matrix, the nanoplatform further mitigates Aβ‐associated oxidative stress and enhances microglial uptake of Aβ‐associated species. In cellular models, the MIPs inhibit Aβ
+                    42
+                    aggregation, reduce intracellular reactive oxygen species, and improve neuronal viability. Following intranasal administration, MIP nanoparticles alleviate amyloid pathology, reduce oxidative damage, and improve cognitive performance in an AD mouse model. This study establishes molecular imprinting as a strategy for engineering synthetic receptors capable of selectively recognizing and functionally regulating pathological proteins in complex biological systems.",crossref,0
+Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement,https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75979?af=R,Wiley: Advanced Materials: Table of Contents,2026-12-26 11:38:43 UTC,2026-12-26 11:38:43+00:00,10.1002/adma.75979,Hao Wu,"ABSTRACT
+                  Confinement engineering offers powerful control over species migration, electronic states, and reaction microenvironments, yet its contributions are often conflated with size, surface, and interfacial effects. Existing reviews often focus on specific architectures or applications, leaving cross‐system relationships among confined species, governing processes, and performance unclear. This Review establishes a mechanism‐oriented framework connecting confined species, restricting boundaries, affected degrees of freedom, mechanistic evidence, and transport penalties. Geometric confinement, electronic‐structure regulation, and microenvironment modulation are examined as coupled but distinguishable processes, while 0D–3D architectures are classified by locally accessible space and host‐network topology. Across thermocatalysis, photocatalysis, and electrocatalysis, the framework compares active‐site stability, reaction‐pathway control, and transport requirements; in supercapacitors and batteries, it connects charge‐carrier chemistry with ion solvation, reversible phase evolution, and interfacial stability. A photocatalytic confinement‐gain spectrum, a Na‐storage‐state map, and evidence matrices distinguish experimentally established effects from theoretical interpretations and alternative explanations. Rather than advocating stronger confinement, this Review identifies species–boundary matching and the balance between stabilization and transport as central design principles. Challenges in operando validation, quantitative attribution, scalable synthesis, and device‐level translation are highlighted, providing transferable guidance for energy‐conversion and storage materials.",crossref,0
+Programming Living Microrobots: Synthetic Gene Circuits and Modular Assembly for Intelligent Biomedical Microsystems,https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76255?af=R,Wiley: Advanced Materials: Table of Contents,2026-12-26 11:44:05 UTC,2026-12-26 11:44:05+00:00,10.1002/adma.76255,Yanmin Zhou,"ABSTRACT
+                  The field of microrobots is pursuing an emerging direction that moves beyond simple externally driven systems toward platforms augmented by embedded biological intelligence. Traditional microrobots face fundamental limitations in dynamic adaptation, autonomous decision‐making, and precise therapy within complex biological organisms. This review systematically outlines an emerging direction in pursuit of a new paradigm—synthetic gene‐mediated modular programming living microrobots—that integrates synthetic biology with micro/nanoengineering. By employing programmable synthetic gene circuits as “biological processors,” this approach controls standardized biological modules for on‐demand assembly and coordination, toward microsystems capable of sensing, decision‐making, and executing complex tasks. This paper thoroughly analyzes the technical core of these systems and their potential for system‐level integration, and highlights their prospective revolutionary promise for addressing core challenges across medical fields. Finally, we critically evaluate key challenges in clinical translation through a risk‐stratified comparison across different biological chassis and delivery routes, and outline future directions toward autonomous functionality, theranostic integration, modular standardization, and personalized therapeutics. This review provides a comprehensive roadmap for designing and developing next‐generation autonomous targeted therapy platforms.",crossref,0
+Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids,https://onlinelibrary.wiley.com/doi/10.1002/anie.1618145?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-26 15:20:41 UTC,2026-12-26 15:20:41+00:00,10.1002/anie.1618145,Xuejing Yang,"ABSTRACT
+                  
+                    Selective production of long‐chain olefins from renewable fatty acids offers an alternative to fossil‐derived routes, but controlling decarboxylative olefination under dynamic electrochemical conditions remains challenging. Robust pulsed decarboxylative olefination emerges from coupled control of half‐cycle charge balance and F
+                    −
+                    ‐mediated interfacial proton chemistry. Cross‐parameter analysis of 188 experiments, combined with machine learning, identifies the logarithm of the anodic‐to‐cathodic half‐cycle charge‐magnitude ratio, log(
+                    Q
+                    a
+                    /
+                    Q
+                    c
+                    ), as the dominant predictive descriptor, with high yields clustering near
+                    Q
+                    a
+                    /
+                    Q
+                    c
+                    = 1. Charge imbalance amplifies interfacial acid‐base oscillations and promotes proton accumulation, whereas the F
+                    −
+                    electrolyte broadens charge‐ratio tolerance, suppresses ester formation and shifts anodic reaction partitioning towards decarboxylation. Systematic variation of F
+                    −
+                    ‐containing speciation supports reversible proton accommodation by F
+                    −
+                    species, while in situ Raman spectroscopy reveals reduced hydrogen‐bond connectivity of interfacial water, consistent with restricted cooperative proton propagation and enhanced proton removal upon cathodic polarity reversal. Under optimised conditions, C11 alkene is obtained in 74.9% yield with 90.1% selectivity from lauric acid. This coupled strategy extends across C8‐C18 fatty acids and lipid‐derived feedstocks, retaining efficacy at a 10 g scale in a two‐electrode cell. These results establish coupled control of pulse‐charge delivery and interfacial proton chemistry as a design principle for decarboxylative electrosynthesis.",crossref,0
+Hydrogenative Depolymerization of Styrenic Polymers Using Supported Potassium Hydride,https://onlinelibrary.wiley.com/doi/10.1002/anie.4616235?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-26 15:23:00 UTC,2026-12-26 15:23:00+00:00,10.1002/anie.4616235,Alexey Fedorov,"ABSTRACT
+                  
+                    Chemical recycling of waste polystyrene (PS) is important for advancing a circular economy, yet its selective conversion to valuable platform chemicals under comparatively mild conditions remains challenging. Here, we report that both reagent‐ and consumer‐grade PS are converted predominantly into ethylbenzene, accompanied by minor amounts of toluene and cumene, at 160°C–250°C under H
+                    2
+                    pressures as low as 2 bar in the presence of reusable carbon‐supported potassium hydride (KH/C), with KH loadings down to 2.5 mol%. The method also applies to heteroaromatic styrenic polymers, including poly(4‐vinylpyridine) and poly(2‐vinylpyridine), which yield the corresponding methyl‐, ethyl‐, and isopropylpyridines. Mechanistic experiments and DFT calculations support a radical pathway in which benzylic or heterobenzylic chain radicals undergo β‐scission and chain‐end unzipping, releasing styrenic monomers and short oligomers. For PS, hydrogenation of styrene produces ethylbenzene, whereas hydrogen‐atom transfer and fragmentation pathways involving dimeric and trimeric species are proposed to produce toluene and cumene. High‐resolution tandem mass spectrometry of protonated poly(4‐vinylpyridine) reveals fragmentation pathways of chain‐end trimer ions, supporting the involvement of short oligomers in product formation. We also report an operationally simple one‐pot variant in which KH/MgO is generated in situ from KOH and metallic Mg under the reaction conditions, with the reaction set up in air.",crossref,0
+An information experiment on the support for the European Green Deal: Intertemporal trade-offs and energy security,https://www.sciencedirect.com/science/article/pii/S0301421526007020?dgcid=rss_sd_all,ScienceDirect Publication: Energy Policy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Klaudijo Klaser,,,0
+State of charge guided time series aggregation to capture long duration energy storage behaviour in energy system models,https://www.sciencedirect.com/science/article/pii/S0306261926023020?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Kenneth Bruninx,,,0
+Grid configuration for reverse power flow accommodation under transmission-distribution coordination,https://www.sciencedirect.com/science/article/pii/S0306261926022865?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Min Chen,,,0
+"Towards realistic energy harvesting for internet of things (IoT) – review of requirements, performance and applicability",https://www.sciencedirect.com/science/article/pii/S0306261926021744?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Thomas Skotnicki,,,0
+PVStruct-mamba: A structure-aware mamba network for fine-grained rooftop photovoltaic panel segmentation from high-resolution remote sensing images,https://www.sciencedirect.com/science/article/pii/S030626192602297X?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Peijun Du,,,0
+A parametric multi-stage site-selection framework for underground hydrogen storage: a case study of the Netherlands,https://www.sciencedirect.com/science/article/pii/S0306261926023160?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Hadi Hajibeygi,,,0
+Unlocking liquidity in cross-regional energy markets with an automated market maker-based exchange mechanism,https://www.sciencedirect.com/science/article/pii/S0306261926022555?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Jiahua Xu,,,0
+A data-driven phase-type structured Markov framework for power-market operating environment modeling with an application to energy storage systems,https://www.sciencedirect.com/science/article/pii/S0306261926023123?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Heungseob Kim,,,0
+ATLAS: Assessment of exTreme event impacts on LArge-scale power systems via Synthetic augmentation,https://www.sciencedirect.com/science/article/pii/S0306261926022518?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Jin Tan,,,0
+Transferring laboratory cell aging models to field battery storage systems: Quantifying uncertainty in lifetime predictions,https://www.sciencedirect.com/science/article/pii/S0306261926022476?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Holger Hesse,,,0
+Comparing binding and voluntary environmental assessment methodologies of renewable and low-carbon hydrogen,https://www.sciencedirect.com/science/article/pii/S0306261926022932?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Robert Makkus,,,0
+Fracture thermal energy storage (FTES): Experiments and modelling from the Bedretto Underground Laboratory,https://www.sciencedirect.com/science/article/pii/S0306261926022646?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Martin O. Saar,,,0
+Deployment-oriented and sample-efficient reinforcement learning for energy management in air-cooled PEMFC-powered UAVs,https://www.sciencedirect.com/science/article/pii/S0306261926022750?dgcid=rss_sd_all,ScienceDirect Publication: Applied Energy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Zhengkai Tu,,,0
+Energy solidarity and third-party access: EU gas and LNG security amid the geopolitics of the energy transition,https://www.sciencedirect.com/science/article/pii/S0301421526007032?dgcid=rss_sd_all,ScienceDirect Publication: Energy Policy,2026-12-27 00:00:00 UTC,2026-12-27 00:00:00+00:00,,Mohammad Hossein Ahmadi,,,0
+Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation,https://onlinelibrary.wiley.com/doi/10.1002/anie.3614045?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:35:57 UTC,2026-12-27 04:35:57+00:00,10.1002/anie.3614045,Liang‐An Chen,"ABSTRACT
+                  
+                    Propargylic substitution is a fundamental strategy in asymmetric catalysis for constructing enantioenriched unsaturated molecules. Yet, the dienylation pathway via nucleophilic attack at the central carbon of propargyl/allenyl‐metal intermediates has remained elusive. Here we report that Cu/Pd synergistic catalysis enables the first catalytic asymmetric dienylation with broad carbon nucleophiles, delivering enantioenriched 1,3‑dienes with good to high levels of regioselectivity (&gt;20:1), enantioselectivity (up to 99.5:0.5
+                    er
+                    ), and geometric selectivity (&gt;20:1). Mechanistic and DFT studies establish distinct roles for the two metals: Palladium governs regiocontrol, while the chiral copper complex is responsible for enantioselectivity, enabling complementary dienylation with high regio‐ and enantioselectivity. Stronger palladium–terminal‐carbon interactions make terminal attack energetically costly and direct the regioselective reaction to the central carbon of the π‐propargyl‐Pd complex, thereby overriding the inherent preference for propargylation and allenylation. The synthetic utility is demonstrated by diverse transformations of the enantioenriched diene products, thereby enabling the rapid assembly of complex molecular architectures. Beyond providing a general strategy for reprogramming the innate regioselectivity of π‑propargyl chemistry, this work highlights the potential of bimetallic synergistic catalysis as a practical platform for tackling long‑standing selectivity challenges in asymmetric synthesis.",crossref,0
+Hypervalent Triangular Antiprisms Enable Nearly Coplanar [As2] Linear Motifs for Large Infrared Birefringence,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-26378?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:38:04 UTC,2026-12-27 04:38:04+00:00,10.1002/anie-26-26378,Jindong Chen,"ABSTRACT
+                  
+                    Linear [Pn
+                    2
+                    ] (Pn = P, As) motifs with delocalized π electrons are promising birefringent‐active units; however, achieving their anisotropic spatial arrangement within a crystal lattice remains challenging. Here, we propose a geometric‐matching strategy that employs triangular prismatic linkers to promote the layered organization of [Pn
+                    2
+                    ] motifs. Using this strategy, we successfully incorporate hypervalent SiAs
+                    6
+                    triangular antiprisms as linkers, and synthesized a new arsenide BaSi
+                    7
+                    As
+                    12
+                    (BSA), featuring nearly coplanar [As
+                    2
+                    ] linear motifs. BSA exhibits a large DFT‐calculated birefringence (Δ
+                    n
+                    ), reaching 0.72 at 0.5 µm and retaining 0.31 at 2 µm. Furthermore, BSA exhibits a moderate optical band gap of 1.42 eV and an infrared transmission edge extending to 9.52 µm. Theoretical calculations establish similarities in the frontier molecular orbital energy levels and bonding characteristics between the hypervalent [SiAs
+                    6
+                    ] unit and the [SiH
+                    6
+                    ] octahedron in K
+                    2
+                    SiH
+                    6
+                    . The nearly coplanar alignment of [As
+                    2
+                    ] motifs lead to strongly anisotropic distribution of π electrons between
+                    ab
+                    plane and
+                    c
+                    axis, accounting for the large birefringence. These findings establish triangular prismatic units as a new class of structural linkers for optimizing the spatial arrangement of birefringence‐active motifs.",crossref,0
+Versatile Zinc Catalyst for Solvent‐Free Selective Polyester Mixture Depolymerization,https://onlinelibrary.wiley.com/doi/10.1002/anie.2703683?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:39:50 UTC,2026-12-27 04:39:50+00:00,10.1002/anie.2703683,Tobin J. Marks,"ABSTRACT
+                  
+                    Catalytic depolymerization of waste polyesters and their admixtures with other polymers remains challenging, reflecting limitations in selectivity, solvent use, and product separation. Here we report an earth‐abundant Zn(OTf)
+                    2
+                    ‐catalyzed (OTf = trifluoromethanesulfonate) solvent‐free, sorting‐free process that converts polyethylene terephthalate (PET) and related polyesters into the corresponding monomer diacids and acetaldehyde under aerobic conditions, even with commodity polymers containing pigments, additives, and other polymers. This process operates across diverse polyester classes, maintaining chemoselectivity in post‐consumer plastics mixtures, blended textiles, and real‐world feedstocks including colored bottles, carpet fibers, and fabrics. Coupling depolymerization to volatile product separation enables direct recovery of high‐purity diacids and acetaldehyde, leaving non‐volatile catalyst and other contaminants behind. Kinetic and isotope‐effect studies, control experiments, acetaldehyde trapping, and DFT computation support a non‐classical Zn
+                    +2
+                    ‐mediated
+                    β
+                    ‐H‐assisted fragmentation via a vinyl ester intermediate, distinct from conventional hydrolytic pathways. Sequential‐addition and multigram continuous‐process simulation experiments confirm catalyst recyclability and integrated monomer recovery, establishing a scalable reaction–separation platform for closed‐loop polyester recycling.",crossref,0
+Targeted Photodegradation of Misfolded Proteins via Self‐Photosensitization With Molecularly Produced Light,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-23734?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:41:51 UTC,2026-12-27 04:41:51+00:00,10.1002/anie-26-23734,Chongzhao Ran,"ABSTRACT
+                  Misfolded proteins are tightly associated with various neurodegenerative diseases, and removing these misfolded proteins is one of the actively pursued approaches for seeking therapeutics. In this study, we demonstrated that molecularly generated light (“molecular light”) from ADLumin‐5 enables self‐photosensitization, promoting the photo‐oxidation and degradation of misfolded proteins, including amyloid‐β (Aβ), tau, α‐synuclein, and TDP‐43 in vitro. We validated the oxidation and degradation via LC–MS, MALDI‐MS, and western blotting. Using Aβ as a showcase, we demonstrated that, upon photo‐oxidation and photo‐degradation, the toxicities of this misfolded protein were significantly reduced. To investigate the therapeutic effects of ADLumin‐5 in vivo, we used the 5xFAD mouse model for a 4‐month longitudinal treatment. In vivo molecular imaging results indicated that ADLumin‐5 could reduce the accumulation of Aβs. Our study presents a novel approach for developing therapeutics for neurodegenerative diseases through the molecular light‐induced degradation of misfolded proteins. Moreover, ADLumin‐5 is a dual‐functional agent that enables both the photodegradation of misfolded proteins and in vivo imaging of changes in misfolded protein burden. Thus, ADLumin‐5 represents a potential phototheranostic agent for neurodegenerative diseases and provides a novel strategy for therapeutic development and drug discovery in this field.",crossref,0
+Ligand Steric Engineering Directs the Self‐Assembly of a Bowl‐Shaped Pd5L8 Cage That Encapsulates C60 and C70,https://onlinelibrary.wiley.com/doi/10.1002/anie.3195763?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:44:40 UTC,2026-12-27 04:44:40+00:00,10.1002/anie.3195763,Dan Li,"ABSTRACT
+                  
+                    Control over self‐assembly of defined structure is central to coordination‐driven self‐assembly, but rationally accessing low‐symmetry metal–organic cages (MOCs) with unconventional metal‐to‐ligand ratios remains a significant challenge. In this work, we employ steric engineering of the ligand to control the self‐assembly of an unprecedented bowl‐shaped Pd
+                    5
+                    L
+                    8
+                    MOC based on dual
+                    N
+                    ‐alkyl substituted 2,6‐di(pyridin‐3‐yl)aniline and Pd(II) centers. Dual
+                    N
+                    ‐alkyl substitution induces pronounced torsional distortion around the central aniline unit and substantially increases the coordination vectors, directing the formation of the low‐symmetry Pd
+                    5
+                    L
+                    8
+                    bowl. Monoalkylated analogues assemble with Pd(II) centers to yield the Pd
+                    2
+                    L
+                    4
+                    lanterns, revealing a critical steric threshold for the topological switch. The resulting bowl possesses a 756 Å
+                    3
+                    cavity and can encapsulate both C
+                    60
+                    and C
+                    70
+                    to form 1:1 host–guest complexes. Notably, it binds C
+                    60
+                    approximately 7.4‐fold more strongly than C
+                    70
+                    . The steric engineering of ligands offers a robust design strategy for accessing unique Pd(II)‐MOCs featuring unconventional topologies and advanced recognition capabilities.",crossref,0
+Structural and Mechanistic Basis for a Noncanonical Baeyer–Villiger Monooxygenase in Alchivemycin Biosynthesis,https://onlinelibrary.wiley.com/doi/10.1002/anie.6467861?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:46:32 UTC,2026-12-27 04:46:32+00:00,10.1002/anie.6467861,Xiaoguang Lei,"ABSTRACT
+                  Alchivemycin A is a polyketide antitumor agent whose essential pharmacophore is the unprecedented heterocyclic 2H‐tetrahydro‐4,6‐dioxo‐1,2‐oxazine (TDO) ring system. TDO ring is constructed by AvmO1, a noncanonical Baeyer–Villiger monooxygenase (BVMO) that catalyzes a remarkable oxygen insertion into an amide bond to form TDO ring system, a transformation unattainable by any other known enzymes or chemical synthesis. Despite this distinctive activity, the structural basis and catalytic mechanism remain poorly understood. In this study, we report the high‐resolution crystal structures of mutant AvmO1, with the product‐bound complex and the apo structure. Structure‐directed mutagenesis pinpointed key amino acid residues responsible for substrate recognition and binding and identified H79 as a core catalytic residue. This residue forms a critical hydrogen bond with the substrate's carbonyl oxygen, which promotes the formation of the key Criegee intermediate. Further analyses combining density functional theory calculations, molecular dynamics simulations, and quantum mechanics/molecular mechanics calculations revealed that the unique microenvironment of the AvmO1 active site constrains the Criegee intermediate in a specific N─C─O─O antiperiplanar conformation, thereby enabling exclusive oxygen insertion into the C─N bond. This study proposes a mechanism underlying this novel enzymology and paves the way for further development of biocatalysis for constructing unique heterocyclic structures.",crossref,0
+Coupling External Polymer Activation and Intracrystalline Transport in ZSM‐5‐Catalyzed Polyolefin Hydrocracking to Propane,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-25023?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:48:27 UTC,2026-12-27 04:48:27+00:00,10.1002/anie-26-25023,Dermot O'Hare,"ABSTRACT
+                  
+                    Selective upcycling of polyolefin waste to a single value‐added product requires controlling the initial cleavage of macromolecular chains and subsequent reactions of smaller intermediates within zeolite micropores. Here, we examine how ZSM‐5 crystal morphology and externally accessible Brønsted acid sites jointly influence polypropylene hydrocracking. Although the catalysts share the MFI framework and comparable overall acidity, their different crystal dimensions and external acid‐site concentration produce markedly different activities and propane yields. Plate‐shaped ZSM‐5 affords approximately 95% polypropylene conversion and 73.5 wt% propane yield at 260°C under 30 bar H
+                    2
+                    , whereas large coffin‐shaped crystals yield only 7.5 wt% propane. Model‐substrate experiments and selective external‐surface passivation support a pathway in which accessible acid sites facilitate initial chain scission, followed by further cracking of shorter intermediates within the micropores. Crystal‐size effects are consistent with transport contributions to the observed activity. Introducing Nb
+                    2
+                    O
+                    5
+                    as an additional external acid source raises the propane yield, reversing the morphology‐dependent performance ranking. Techno‐economic and life‐cycle analyses suggest potential advantages over fossil‐derived propane under the modelled assumptions. These findings highlight the coupled roles of external acidity and crystal morphology in selective plastic upcycling.",crossref,0
+Polytetrafluoroethylene for Mechanochemical Halogen‐Atom Transfer: En Route to Thioethers,https://onlinelibrary.wiley.com/doi/10.1002/anie.6098938?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:51:33 UTC,2026-12-27 04:51:33+00:00,10.1002/anie.6098938,Weike Su,"ABSTRACT
+                  We report a sustainable mechanochemical platform for C–S bond construction that repurposes commodity polytetrafluoroethylene (PTFE) as a recyclable mechanoradical reservoir. Upon mechanical activation, PTFE‐derived radicals trigger direct halogen atom transfer of organic halides, generating carbon‐centered radicals that couple with disulfides to furnish structurally diverse thioethers, including (hetero)aryl–alkyl, alkyl–alkyl, and (hetero)aryl–(hetero)aryl architectures. The methodology enables late‐stage functionalization of complex pharmaceuticals and natural products, as well as the direct synthesis of thioether‐containing drugs and a PROTAC candidate. When alkenyl or alkynyl sulfones are employed as radical acceptors, trace iron leached from milling equipment acts as an in situ reductant to achieve dual functionalization of organic halides, concurrently generating functionalized alkenes or alkynes and thioethers while valorizing the conventionally wasted sulfonyl moiety. The protocol is readily scaled up by twin‐screw reactive extrusion for continuous lansoprazole thioether synthesis, with post‐reaction residues repurposed as reactive fluorinating agents. This work establishes a general and scalable mechanochemical radical platform that redefines commodity polymers as sustainable reagents in synthetic chemistry.",crossref,0
+Highly Enantioselective Synthesis of Styrene Isosteres Through Late‐Stage Ligand Modification,https://onlinelibrary.wiley.com/doi/10.1002/anie.2430368?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:54:05 UTC,2026-12-27 04:54:05+00:00,10.1002/anie.2430368,Zhuangzhi Shi,"ABSTRACT
+                  
+                    Saturated isosteres of aromatic rings have emerged as privileged motifs for expanding three‐dimensional chemical space in medicinal chemistry. Despite their potential, enantioselective access to substituted styrene isosteres remains largely unresolved. Herein, we report a highly enantioselective palladium‐catalyzed coupling of vinyl bromides with a
+                    meso
+                    ‐diboron reagent derived from norbornadiene, enabling direct access to olefin‐substituted boron‐containing nortricyclanes. A key feature of this strategy is the rapid generation of stereochemically diverse oxaphosphole ligands through late‐stage modification enabled by rhodium‐catalyzed P(III)‐directed C–H activation, allowing systematic optimization of the ligand environment for this challenging asymmetric transformation. The resulting system tolerates a broad range of vinyl bromides, delivering the corresponding nortricyclanes in high yields and excellent enantioselectivities. By addressing a longstanding challenge in the asymmetric synthesis of chiral styrene isosteres, this work expands the accessible chemical space of stereochemically defined arene surrogates and highlights late‐stage ligand modification as an effective strategy for accelerating catalyst discovery.",crossref,0
+Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-24366?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:54:08 UTC,2026-12-27 04:54:08+00:00,10.1002/anie-26-24366,Xiaofei Hu,"ABSTRACT
+                  
+                    Initially anode‐free sodium metal batteries (AFSMBs) offer high energy density, streamlined fabrication, and cost‐effectiveness, yet suffer from the dilemma of limited sodium inventory and irreversible sodium depletion. Herein, a whole‐cell Na‐inventory management strategy is proposed, which synergistically integrates interfacial Na preservation with intrinsic Na compensation. To illustrate, AFSMBs were assembled by pairing a nanosilver‐modified current collector (N‐Ag/Cu), fabricated via a silver‐mirror reaction, with a Na‐rich cathode (9‐FN@NVP) prepared through a one‐step process. Experimental and theoretical results reveal that N‐Ag/Cu exhibits a favorable balance between Na affinity and low reactivity, while Ag/Cu‐induced charge redistribution mitigates self‐discharge and facilitates the formation of anion‐derived, self‐limiting solid electrolyte interphase (SEI) to decrease Na loss by suppressing parasitic reactions and dendritic growth. The 9‐FN@NVP provides cyclable Na for reversible (de)intercalation and compensates for irreversible Na loss during interphase formation and subsequent cycling. Consequently, the anode‐free pouch cell exhibits an energy density of 318 Wh kg
+                    −1
+                    and maintains stable cycling for 250 cycles. Remarkably, wide‐temperature stability (−30°C to 60°C) is achieved, with nearly 100% capacity retention after 3500 cycles at −30°C. This work offers a promising strategy for advancing anode‐free sodium metal batteries through whole‐cell Na‐inventory management.",crossref,0
+Dynamic B–N Coordination Enables Extreme Impact‐Stiffening With Room‐Temperature Reprocessability,https://onlinelibrary.wiley.com/doi/10.1002/anie.2738484?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:55:06 UTC,2026-12-27 04:55:06+00:00,10.1002/anie.2738484,Xinxing Zhang,"ABSTRACT
+                  
+                    Modern impact‐resistant materials for defense and aerospace applications demand exceptional energy dissipation. However, polymers typically fail under high‐speed impact because molecular‐chain freezing induces brittleness. Herein, we report a dynamic borate‐ester network incorporating an amino heterocycle‐functionalized branched modifier, in which reversible B–N coordination regulates the network relaxation behavior and enables extreme impact‐stiffening. Nitrogen donors occupy the vacant p orbitals of boron atoms, stabilizing the dynamic network and enhancing its frequency‐dependent responsiveness. This coordination‐stiffening mechanism enables a reversible soft‐to‐rigid transition with an 8833‐fold modulus enhancement and delivers an outstanding energy absorption capacity of 8.31 MJ m
+                    −
+                    3
+                    . Fiber composites incorporating this material achieve a record ballistic protection of 201.5 J cm
+                    −
+                    3
+                    and unique rebound behavior, representing a 98.7% performance enhancement over multilayer Kevlar benchmark. Notably, reversible dissociation and reformation of B–N coordination enable room‐temperature reprocessing and facilitate subsequent reuse under ambient conditions. This work opens a new route to impact‐stiffening materials that combine high performance with room‐temperature reprocessability.",crossref,0
+Fe(III)‐Mediated Photochemical CH3COOH Synthesis via Anaerobic Coupling of CH4 and CO,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-27326?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:56:47 UTC,2026-12-27 04:56:47+00:00,10.1002/anie-26-27326,Nannan Sun,"ABSTRACT
+                  
+                    Direct conversion of methane (CH
+                    4
+                    ) into high‐value oxygenated chemicals under mild conditions remains a long‐standing challenge. Herein, we present a facile photochemical system based on Fe(III)–H
+                    2
+                    O complexes for the efficient and selective synthesis of CH
+                    3
+                    COOH via anaerobic coupling of CH
+                    4
+                    and CO. This simple system achieved a remarkable CH
+                    3
+                    COOH production rate of 343.7 mmol·mol
+                    Fe
+                    −1
+                    ·h
+                    −1
+                    and 89.0% selectivity, and exhibited cycling stability under the Fe(III) regeneration protocol. Mechanistic investigations support a ligand‐to‐metal charge transfer (LMCT) pathway, in which hydroxyl radicals (•OH) generated from the [(H
+                    2
+                    O)
+                    5
+                    Fe(III)(OH)]
+                    2+
+                    complex enable the efficient activation of CH
+                    4
+                    to form methyl radicals (•CH
+                    3
+                    ). Subsequently, the Fe(II) captures •CH
+                    3
+                    to form an Fe(III)–CH
+                    3
+                    intermediate. CO coordination and migratory insertion would then yield an Fe(III)–acetyl complex. The acetyl radical (CH
+                    3
+                    CO•) released from this complex could couple with •OH to form CH
+                    3
+                    COOH. Compared with heterogeneous systems, the homogeneous aqueous environment facilitates contact between dissolved Fe species, CH
+                    4
+                    ‐derived •CH
+                    3
+                    radicals, and CO without requiring transport to and from solid active sites. This work provides a novel and insightful strategy for the rational design of advanced systems toward the direct conversion of CH
+                    4
+                    into high‐value multi‐carbon oxygenated products.",crossref,0
+Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules,https://onlinelibrary.wiley.com/doi/10.1002/anie.2561054?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 04:57:38 UTC,2026-12-27 04:57:38+00:00,10.1002/anie.2561054,Qiang Peng,"ABSTRACT
+                  
+                    Synergistically enhancing the coverage of self‐assembled molecules (SAMs), reinforcing the buried surface and regulating crystallization are crucial for achieving high‐performance perovskite solar cells and modules. Herein, to address above problems, a novel approach has been developed by inserting a layer of 4‐(aminomethyl)benzenesulfonamide acetate (MAc) at the SAMs/perovskite interface. Comprehensive characterizations demonstrate that the coverage of SAMs onto nickel oxide (NiOx) substrate is enhanced to 7.85 × 10
+                    13
+                    molecules cm
+                    −2
+                    with uniform distribution and strong resistance to the erosion of the perovskite precursor solution and illumination because of the acid–base interaction between Me‐4PACz and MAc. Meanwhile, the benzylamine unit in MAc tends to interact with the buried interface, regulates the crystallization and growth of upper‐layer perovskite, and releases residual stress. Consequently, the inverted device achieves an efficiency of 27.26% (certified 26.86%) with a quasi‐steady‐state output of 26.95% (certified 26.48%), and the corresponding module obtains an efficiency of 24.35% (52.14 cm
+                    2
+                    ). Notably, these devices sustain over 90% of their initial efficiency after aging for 2000 h in an outdoor atmosphere and real‐time tracking at the maximum power point with a simulated one‐sun (AM1.5G, 100 mW cm
+                    −2
+                    ), respectively. This work provides a universal method for tailoring the HTL/perovskite interface toward developing high‐performance photovoltaic devices.",crossref,0
+Spatiotemporal Mapping of Ferroptosis in Nonalcoholic Fatty Liver Disease With a Dual‐RONS Probe,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-25195?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:00:03 UTC,2026-12-27 05:00:03+00:00,10.1002/anie-26-25195,Jong Seung Kim,"ABSTRACT
+                  
+                    Nonalcoholic fatty liver disease (NAFLD) is driven by persistent metabolic dysregulation and lipid overload, which promote oxidative injury and progressive hepatic dysfunction. Ferroptosis‐associated lipid peroxidation has emerged as an important contributor to NAFLD progression, highlighting the need to resolve how distinct reactive species evolve during disease development and therapeutic intervention. Here, we report
+                    HCl‐ONO
+                    , a single‐molecule fluorescent probe for paired monitoring of hypochlorous acid (HClO) and peroxynitrite (ONOO
+                    −
+                    ) in NAFLD. Modular click assembly integrates hemicyanine and naphthalimide sensing units, coupling their cellular delivery while preserving independent fluorescence outputs at 725 and 565 nm. In lipid‐stressed hepatic stellate cells and NAFLD mice,
+                    HCl‐ONO
+                    tracked disease‐associated signal increases and their attenuation following ferrostatin‐1 or liraglutide treatment, supported by complementary assessments of ferroptosis‐associated injury. Time‐course measurements and two‐parameter flow cytometry captured channel‐dependent treatment responses and shifts in same‐cell signal distributions, providing information beyond either channel alone. Direct fluorescence analysis of mouse serum revealed disease‐ and treatment‐associated trends consistent with conventional biochemical indices at the experimental‐group level, extending paired oxidant sensing to blood‐derived samples and supporting its utility for monitoring pharmacological responses.
+                    HCl‐ONO
+                    connects cellular and tissue imaging with serum‐based analysis, enabling a more comprehensive assessment of redox changes during NAFLD progression and intervention.",crossref,0
+A Metallic Ground State in a Niobium‐Pyrazine Coordination Framework,https://onlinelibrary.wiley.com/doi/10.1002/anie.3814016?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:00:56 UTC,2026-12-27 05:00:56+00:00,10.1002/anie.3814016,Rodolphe Clérac,"ABSTRACT
+                  
+                    Conductive metal‐organic frameworks (MOFs) based on low‐valent heavy transition metals remain largely unexplored despite the strong metal‐ligand covalency and extended orbitals that should favor electronic delocalization. Herein, we report
+                    
+                      Nb(pyz)
+                      2
+                      Cl
+                      2
+                    
+                    (pyz = pyrazine), a layered coordination framework with a metallic electronic ground state. Although charge transport in pressed pellets is limited by thermally activated grain‐boundary hopping, the high room‐temperature conductivity of 1.2 S cm
+                    −1
+                    , temperature‐independent Pauli susceptibility, finite Sommerfeld coefficient (
+                    γ
+                    = 14(2) mJ K
+                    −2
+                    mol
+                    −1
+                    ), Wilson ratio close to unity, and periodic density functional theory calculations consistently demonstrate a finite density of states at the Fermi level. X‐ray absorption spectroscopy further reveals a strongly delocalized electronic structure involving mixed Nb 4d, Cl 3p, and pyz π* states. These results identify low‐valent early‐4d ions as promising components for electronically delocalized coordination solids and extend metallic metal‐organic frameworks beyond the 3d transition‐metal series.",crossref,0
+Hydration‐Triggered Phosphorescence Enhancement,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-27310?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:02:34 UTC,2026-12-27 05:02:34+00:00,10.1002/anie-26-27310,Xiang Ma,"ABSTRACT
+                  For organic room‐temperature phosphorescence (RTP) in aqueous systems, water is unavoidable but detrimental to triplet excitons, primarily through oxygen quenching and water‐induced matrix relaxation. In this study, a strategy of microphase separation is proposed to achieve water‐enhanced RTP with dynamic reversible behavior. A high‐transparency (&gt;85%) polymer is prepared by incorporating poly(ethylene glycol) (PEG) into hydrophobic poly(meth)acrylates backbones, with embedded luminophores. Upon hydration, water selectively associates with PEG‐rich regions and drives structural reorganization, forming rigid hydrophobic domains that confine luminophores and suppress non‐radiative transitions. Consequently, the phosphorescent lifetime is prolonged by up to nearly 90‐fold, accompanied by fully reversible and dynamically tunable RTP during hydration and dehydration processes, enabling visualization and quantitative monitoring of water content. This work turns water from a phosphorescence quencher into an enhancer and paves a new way for lifetime‐readable water‐responsive RTP materials.",crossref,0
+Interbond Transition Enables Strong and Tough Poly(Vinyl Alcohol)‐Based Hydrogels for Puncture and Impact Protection,https://onlinelibrary.wiley.com/doi/10.1002/anie.2083806?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:05:50 UTC,2026-12-27 05:05:50+00:00,10.1002/anie.2083806,Tao Chen,"ABSTRACT
+                  
+                    Hydrogels integrating impact and puncture resistance are critical for advanced protective technologies. Dynamic bonds are widely utilized to mitigate the inherent mechanical tradeoffs of hydrogels, yet the complex synergies in multibond networks are commonly oversimplified via parallel mechanical models, limiting mechanistic understanding and rational material design. In this study, we construct a single‐network poly (vinyl alcohol) (PVA) hydrogel consisting of Fe
+                    3+
+                    –catechol coordination and hydrogen bonds, enabling the identification of a distinct interbond transition mechanism during deformation. In situ tensile Raman spectroscopy reveals continuous dissociation and reorganization of coordination bonds, while strain‐dependent Fourier‐transform infrared spectroscopy indicates the proposed transient catechol–PVA hydrogen bond formation accompanying structural evolution. Blocking the hydrogen bonds in the hydrogel by glycerol can largely preserve coordination‐derived strength, but the fracture strain reduces from ∼1,000% to ∼500%, suggesting that transient hydrogen‐bonded states sustain coordination bond reorganization under large strain. Enabled by this interbond transition, the developed hydrogel not only exhibits mechanical property and excellent toughness, but also possesses distinctive impact/puncture resistance and cyclic durability. This work extends multibond‐network design from functional complementarity to the engineering of bond‐state transitions, providing an effective strategy to mitigate the strength‐deformability tradeoff in high‐performance protective hydrogels.",crossref,0
+RNA‐Actuated Protein Degradation by CRISPR‒Cas7‐11 for Programming Sensing and Regulatory Protein Circuits,https://onlinelibrary.wiley.com/doi/10.1002/anie.4153690?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:08:16 UTC,2026-12-27 05:08:16+00:00,10.1002/anie.4153690,Jian‐Hui Jiang,"ABSTRACT
+                  RNA‐actuating circuits that can transform RNA transcripts into programmable cellular functions would enable cell‐specific imaging and therapeutic intervention. Here we unveil an RNA‐actuated protein degradation (RAPID) mechanism in the CRISPR‒Cas7‐11 system, which can function as composable components for programming RNA sensing and regulatory protein circuits. We show that RNA‐activated CRISPR‐associated proteolytic cleavage exposes a cryptic N‐degron, inducing degradation of various fusion proteins. The degradation efficiency is enhanced via rational N‐degron engineering. RAPID is further demonstrated in programming a sensing protein circuit for ratiometric RNA imaging using fluorescent protein exchange with quantitation and single‐nucleotide discrimination ability. RAPID is then harnessed to compose regulatory protein circuits using protease complementation, enabling RNA‐actuated control of diverse cell behaviors including protein secretion, surface display and pyroptosis induction. Our findings reveal an unrecognized mode of RNA‐activated protein degradation and establish Cas7‐11 as a versatile platform for programming RNA‐actuated protein circuits for imaging and therapeutic applications.",crossref,0
+Controlled Synthesis of Low‐Molar‐Mass Poly(vinylidene fluoride): Facile Access to Bimodal Blends for High Dielectricity,https://onlinelibrary.wiley.com/doi/10.1002/anie.2965513?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:09:03 UTC,2026-12-27 05:09:03+00:00,10.1002/anie.2965513,Mao Chen,"ABSTRACT
+                  
+                    Polyvinylidene fluoride (PVDF) is widely recognized for its outstanding electroactive response, making it a leading candidate for flexible electronic systems. However, despite the well‐established benefits of bimodal molar‐mass distributions in optimizing polymer properties, the preparation of bimodal PVDF has been severely impeded by the lack of synthetic access to a well‐defined low‐molar‐mass (LMM) component. Here, we report a visible‐light‐driven, photo‐mediated reversible‐deactivation radical polymerization of vinylidene fluoride (VDF) using a fluorinated iniferter, enabling controlled chain growth with narrow dispersities and high end‐group fidelity. This platform not only affords reliable access to LMM PVDF but also establishes a versatile macro‐initiator for the covalent connection of diverse second blocks, including poly(vinyl ester), poly(fluoroalkene‐co‐vinyl ester), and poly(perfluorovinyl ether‐co‐vinyl ether), with exceptional structural flexibility. Beyond polymerization, we investigate bimodal PVDF blends of LMM and high‐molar‐mass components. The LMM fraction promotes
+                    β
+                    ‐phase crystallization, affording films with substantially enhanced dielectric constants and low loss. Increasing LMM chain length progressively diminishes crystallinity,
+                    β
+                    ‐phase content, and dielectric constant, suggesting its tunable modulating role. The bimodal strategy circumvents inorganic filler complications while preserving mechanical integrity. This work establishes a unified platform from controlled polymerization to tailored dielectric properties, facilitating on‐demand engineering of advanced electroactive materials.",crossref,0
+Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers,https://onlinelibrary.wiley.com/doi/10.1002/anie.7408532?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:11:29 UTC,2026-12-27 05:11:29+00:00,10.1002/anie.7408532,Jacques Lalevée,"ABSTRACT
+                  
+                    The near infrared (NIR) light‐initiated emulsion (co)polymerization of (meth)acrylates is reported. Polymerization was initiated using a NIR‐absorbing photothermal dye in combination with sodium
+                    para
+                    ‐toluenesulfinate and potassium persulfate. This produced highly stable poly(methyl methacrylate) latexes. The initiation process enabled rapid monomer conversion under mild conditions, with latex particle average diameters ranging from 84 to 102 nm, and no coagulum formation. Furthermore, the green coloration of the latex after full MMA conversion allowed for re‐initiation of polymerization upon monomer addition and further irradiation. This study highlights the potential of photothermal effects for NIR‐induced emulsion polymerization and opens perspectives for sequential polymerization strategies.",crossref,0
+Long‐Lived Charge‐Transfer States in a Bicarbonate‐Exfoliated Hydrogen‐Bonded Organic Framework for Aqueous CO2 Photoreduction,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-24675?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:13:52 UTC,2026-12-27 05:13:52+00:00,10.1002/anie-26-24675,Gangfeng Ouyang,"ABSTRACT
+                  
+                    Photocatalytic CO
+                    2
+                    reduction (PCO
+                    2
+                    R) in fully aqueous solutions serves as a sustainable means of CO
+                    2
+                    utilization, but the generally severe charge recombination of water‐compatible light absorbers hinders its efficacy. Herein, we put forward a bicarbonate‐exfoliation strategy to improve the charge separation of several hydrogen‐bonded organic frameworks (HOFs) by dispersing the bulk HOF particles in aqueous alkali bicarbonate solutions to yield ultrafine aggregates. As exemplified by a pyrene‐based HOF, the bicarbonate‐induced H‐bonding cleavage and the retained pyrenyl stacking jointly transform the bulky, strongly coupled aggregates into nanosized, weakly coupled assemblies. This structural transformation promotes the formation of long‐lived intermolecular charge‐transfer states which greatly improves the charge separation with excited‐state lifetimes boosted by nearly two orders of magnitude (2.4 vs. 132 ns), thus substantially enhancing the hole‐scavenging efficiency in its precious‐metal‐free, fully aqueous system for PCO
+                    2
+                    R. Benefiting from data‐driven parameter optimizations, very high CO production rates over 10 000 µmol g
+                    −1
+                    h
+                    −1
+                    have been achieved under simulated sunlight, much superior to most PCO
+                    2
+                    R systems with colloidal organic semiconductors (typically &lt; 3000 µmol g
+                    −1
+                    h
+                    −1
+                    ).",crossref,0
+Molecule Engineering Reinforced Buried Interfacial Contact for Fully Textured Monolithic Perovskite–Silicon Tandem Solar Cells,https://onlinelibrary.wiley.com/doi/10.1002/anie.4040281?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:14:48 UTC,2026-12-27 05:14:48+00:00,10.1002/anie.4040281,Shangfeng Yang,"ABSTRACT
+                  
+                    Carbazole‐based phosphoric acid self‐assembled monolayers (SAMs) are widely used as hole transport layers (HTLs) in perovskite–silicon tandem solar cells (PSTSCs). However, conventional SAMs (e.g., MeO‐2PACz) with planar configurations exhibit weak anchoring on fully textured silicon heterojunction (HJT) surfaces (pyramid height of ∼3 µm), limiting their compatibility with industrial processes. Here, we design a novel carbazole‐based SAM featuring non‐coplanar phenyl groups at both carbazole termini, MeO‐2Ph‐4PACz (4‐(4,14‐dimethoxy‐9H‐dibenzo[c,g]carbazole‐9‐yl)butyl). This structural modification enlarges the spatial dihedral angle, increasing the dipole moment, and interfacial anchoring strength. The robust SAM enables uniform large‐area perovskite deposition on textured substrates via scalable slot‐die coating, improving charge extraction and suppressing trap‐induced recombination. Consequently, fully textured PSTSCs (1.05 cm
+                    2
+                    ) achieve a record power conversion efficiency (PCE) of 33.86% (certified 33.42%), while 220.46 cm
+                    2
+                    devices attain 29.52% PCE. This work overcomes the critical barriers in SAM design for textured interfaces, advancing the commercialization of high‐efficiency perovskite–silicon tandem solar cells.",crossref,0
+High‐Performance White Circularly Polarized OLEDs Enabled by Self‐Organized Chiral Liquid Crystal Semiconductor Materials,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-25282?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:16:34 UTC,2026-12-27 05:16:34+00:00,10.1002/anie-26-25282,Meng Li,"ABSTRACT
+                  
+                    White circularly polarized organic light‐emitting diodes (CP‐OLEDs) are crucial for next‐generation displays and lighting, yet simultaneously achieving high external quantum efficiency (EQE) and large dissymmetry factors (
+                    g
+                    ) remains challenging. Here, a pair of enantiomeric chiral liquid crystal (CLC) molecules,
+                    R
+                    /
+                    S
+                    ‑
+                    PFN
+                    , is designed to integrate chirality, luminescence, and charge transport into a single‐molecule framework. After thermal annealing, the neat films self‐organize into helical structures, exhibiting strong circularly polarized luminescence with luminescent dissymmetry factors (|
+                    g
+                    lum
+                    |) of 0.56 and balanced ambipolar mobilities. Upon doping with a trace amount of an achiral orange thermally activated delayed fluorescence emitter, the CLC simultaneously serves as a chiral and energy host, yielding white photoluminescence with Commission Internationale de l'Eclairage (CIE) coordinates of (0.32, 0.33) and |
+                    g
+                    lum
+                    | up to 0.45. Solution‐processed CP‑OLEDs employing these organized CLC films as the emitting layer deliver white circularly polarized electroluminescence (CIE 0.30, 0.33) with a maximum EQE of 8.7% and |
+                    g
+                    EL
+                    | up to 0.21, representing the best combination of EQE and
+                    g
+                    EL
+                    reported for white CP‑OLEDs. This work establishes self‐organized CLC semiconductors as a multifunctional materials platform integrating chirality, luminescence, and charge transport, and opens a new avenue toward high‐performance white CP‐OLEDs.",crossref,0
+"Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",https://onlinelibrary.wiley.com/doi/10.1002/anie-26-24612?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:20:29 UTC,2026-12-27 05:20:29+00:00,10.1002/anie-26-24612,R. Graham Cooks,"ABSTRACT
+                  
+                    In our recent publication on the conversion of cyclohexanone to adipic acid in microdroplets without added reagents (
+                    Angewandte Chemie International Edition
+                    ,
+                    2026
+                    , Volume 65, Issue 39, e1888676), we proposed a mechanism, in which the water radical cation (H
+                    2
+                    O
+                    +•
+                    ) serves as the initial oxidizing species. Recognizing that reaction mechanisms are rarely established with complete certainty, a reasonable question is whether this proposal is chemically plausible and what evidence supports it. In this reply to Correspondence (
+                    Angew. Chem. Int. Ed
+                    . 2026, Volume 65, Issue 46, e6377017), we elaborate on the proposed mechanism of adipic acid formation within the broader context of microdroplet reaction acceleration, encompassing both acid‐catalyzed and oxidation reactions. We acknowledge that our current measurements do not allow assignment of the quantitative relative contributions of H
+                    2
+                    O
+                    +•
+                    versus
+                    •
+                    OH to product formation. We also argue that the points raised in the Correspondence do not alter the central conclusions of our original work.",crossref,0
+Near‐Ideal Elastic Polymer Electrolyte Enables Li2O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries,https://onlinelibrary.wiley.com/doi/10.1002/anie.3143794?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:21:20 UTC,2026-12-27 05:21:20+00:00,10.1002/anie.3143794,Xiaokong Liu,"ABSTRACT
+                  
+                    Stabilization of Li‐metal anodes remains a key challenge in solid‐state Li‐metal batteries, as both the solid–electrolyte interphase (SEI) chemistry and electrolyte–Li interfacial mechanics govern the reversibility of lithium plating/stripping. Despite extensive efforts devoted to constructing favorable inorganic‐rich SEIs, solid‐state electrolyte designs that synergistically integrate SEI regulation with adaptive interfacial mechanics for persistent Li‐anode stabilization remain scarce. Here, we report a near‐ideal elastic solid polymer electrolyte (SPE) that integrates SEI chemistry regulation with adaptive mechanical stabilization of the electrolyte–Li interface for ultradurable Li‐metal cycling. The near‐ideal elastic SPE with minimized viscous dissipation recovers instantaneously and completely from cycling‐induced deformation and maintains intimate electrolyte–Li contact, mechanically stabilizing the evolving electrolyte–Li interface and meanwhile regulating interfacial reaction environments toward a Li
+                    2
+                    O‐dominant inorganic SEI. Such synergistic chemical and mechanical Li‐anode stabilization homogenizes Li
+                    +
+                    flux and minimizes interfacial resistance, promoting planar layer‐by‐layer Li plating/stripping and suppressing dendritic Li growth. Consequently, Li|Li symmetric cells cycle stably for nearly one year (8700 h) at 0.1 mA cm
+                    −2
+                    , and LiFePO
+                    4
+                    ‐based Li‐metal batteries exhibit ultrastable cycling for 4100 cycles with &gt;90% capacity retention at 1C. This work establishes a new SPE design principle for Li‐anode stabilization toward safe and durable solid‐state Li‐metal batteries.",crossref,0
+Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis,https://onlinelibrary.wiley.com/doi/10.1002/anie.7411477?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:22:23 UTC,2026-12-27 05:22:23+00:00,10.1002/anie.7411477,Banglin Chen,"ABSTRACT
+                  
+                    Controlling reaction pathways on multimetallic catalysts requires understanding how chemically distinct metal centers cooperate electronically, yet such cooperation is often obscured by composition‐averaged descriptors. Here, we show that FeCoNiCuMn high‐entropy alloy nanoparticles supported on ZIF‐8‐derived N‐doped carbon (NC) form a coupled multimetal d‐state at the alloy‐carbon interface. This coupling directs peroxydisulfate (PDS) activation toward singlet oxygen (
+                    1
+                    O
+                    2
+                    ) formation. X‐ray absorption spectroscopy shows that the alloy is predominantly metallic and locally distorted, with metal‐nitrogen coordination at the interface. Density functional theory calculations identify strong electronic coupling among the constituent 3d states. Co and Fe bind PDS most strongly. Ni, Cu, and Mn also contribute electronically to the adsorbate state. Coupling among the metal sites enhances catalyst‐to‐PDS charge transfer and lowers the free‐energy barrier for
+                    1
+                    O
+                    2
+                    release from 0.99 eV on NC to 0.32 eV on alloy. Electron spin resonance (ESR), molecular probes, D
+                    2
+                    O isotope experiments, and kinetic analysis all point to
+                    1
+                    O
+                    2
+                    as the dominant reactive species. The kinetic analysis attributes more than 80% of tetracycline hydrochloride degradation to
+                    1
+                    O
+                    2
+                    contribution. The catalyst maintains high activity in complex water matrices and 240 h of continuous‐flow operation. Multimetal d‐state coupling thus provides a mechanistic design principle for pathway‐selective oxidation on compositionally complex catalysts.",crossref,0
+Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries,https://onlinelibrary.wiley.com/doi/10.1002/anie-26-24458?af=R,Wiley: Angewandte Chemie International Edition: Table of Contents,2026-12-27 05:23:23 UTC,2026-12-27 05:23:23+00:00,10.1002/anie-26-24458,Zhongwei Chen,"ABSTRACT
+                  
+                    Designing electrolyte additives for long‐life Ah‐level aqueous zinc‐ion batteries (AZIBs) remains challenging and lacks a theoretical framework. Herein, guided by theoretical calculations, we reveal the limitations of single‐descriptor screening and propose a configuration‐guided strategy for the simultaneous optimization of interfacial stability and kinetics. We establish a dual‐descriptor framework in which molecular electrostatic potential (MEP) reflects interfacial anchoring tendency associated with cycling durability, whereas configuration dispersion index (CDI) quantifies the three‐dimensional geometric characteristics of molecular adsorption configurations relevant to ion transport. Following this theoretical framework, diacetone acrylamide (DAAM), featuring a relatively negative MEP and a high CDI, is identified as an effective additive that reorganizes the electric double layer, decreases interfacial H
+                    2
+                    O activity, and facilitates Zn
+                    2+
+                    transport, delivering a high apparent Zn
+                    2+
+                    transference number of 0.89. It concurrently suppresses cathode dissolution and supports reversible Zn
+                    2+
+                    /H
+                    +
+                    co‐storage, achieving dual‐interface stabilization. Consequently, the Zn//Zn cell cycles for 7200 h at 20 mA cm
+                    −2
+                    , while Zn//NaV
+                    3
+                    O
+                    8
+                    ·1.5H
+                    2
+                    O (NVO) cells exceed 25000 cycles and display rate capability up to 40 A g
+                    −1
+                    . Furthermore, 1.73‐Ah and 0.8‐Ah pouch cells achieve 220 and 1450 cycles, respectively. This work provides a descriptor‐guided framework for additive design in AZIBs.",crossref,0
